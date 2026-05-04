@@ -1,0 +1,2 @@
+# Sustansya-Guide-A-Digital-Meal-Planning-Intervention-for-Malnutrition-Recovery
+Sustansya Guide is a web-based meal planning system designed to support malnutrition recovery through data-driven nutrition. The platform calculates individualized daily caloric and protein requirements using user biometric inputs (age, weight, height), then generates optimized meal plans using locally available, budget-friendly ingredients.
